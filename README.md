@@ -9,6 +9,7 @@ Examples link to files in real projects, grouped by stack.
 - [Specs and Official Docs](#specs-and-official-docs)
 - [Real-World Examples](#real-world-examples)
 - [Templates and Generators](#templates-and-generators)
+- [Tools](#tools)
 <!-- toc-end -->
 
 ## Specs and Official Docs
@@ -219,6 +220,24 @@ Instruction files committed to public repositories. Each link points to the file
 - [agentrc](https://github.com/microsoft/agentrc) - Analyzes a codebase and generates agent instruction files from the code.
 - [agentseed](https://github.com/avinshe/agentseed) - CLI that writes an `AGENTS.md` from detected languages, frameworks, and commands without an API key.
 - [GenerateAgents.md](https://github.com/originalankur/GenerateAgents.md) - Generates `AGENTS.md` files for local or GitHub repositories using DSPy.
+
+## Tools
+
+### Sync and Conversion
+
+- [ai-rules](https://github.com/block/ai-rules) - Manages rules, commands, and skills across multiple coding agents from one place.
+- [ai-rulez](https://github.com/Goldziher/ai-rulez) - Generates native config files for Claude, Cursor, Copilot, Windsurf, Gemini, Codex, and other tools from one source.
+- [APM](https://github.com/microsoft/apm) - Agent package manager that installs instructions, skills, and prompts and compiles them into per-tool files such as `.github/copilot-instructions.md`.
+- [dotagent](https://github.com/johnlindquist/dotagent) - Parses and converts between agent configuration formats.
+- [rulebook-ai](https://github.com/botingw/rulebook-ai) - Manages rule templates for Copilot, Cursor, Roo Code, Cline, Windsurf, Claude Code, Gemini CLI, and others.
+- [Ruler](https://github.com/intellectronica/ruler) - Keeps rules in one `.ruler/` directory and writes them to each agent's expected file.
+- [rulesync](https://github.com/dyoshikawa/rulesync) - CLI that generates rule and config files for many coding agents from shared sources.
+- [vibe-rules](https://github.com/FutureExcited/vibe-rules) - Saves, loads, and distributes rules across editors and packages.
+
+### Linters
+
+- [agnix](https://github.com/agent-sh/agnix) - Linter and language server that validates `CLAUDE.md`, `AGENTS.md`, `SKILL.md`, hooks, and MCP config, with autofixes.
+- [cclint](https://github.com/carlrannaberg/cclint) - Linter for Claude Code project files, including `CLAUDE.md` and `AGENTS.md`.
 
 ## Contributing
 
