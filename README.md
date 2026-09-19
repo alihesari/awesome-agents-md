@@ -7,6 +7,7 @@ Examples link to files in real projects, grouped by stack.
 ## Contents
 
 - [Specs and Official Docs](#specs-and-official-docs)
+- [Real-World Examples](#real-world-examples)
 <!-- toc-end -->
 
 ## Specs and Official Docs
@@ -48,6 +49,152 @@ Examples link to files in real projects, grouped by stack.
 - [VS Code: Use custom instructions](https://code.visualstudio.com/docs/agent-customization/custom-instructions) - How VS Code applies `copilot-instructions.md`, `*.instructions.md`, and `AGENTS.md` to chat and agent mode.
 - [Warp: Rules for agents](https://docs.warp.dev/agents/capabilities/rules/) - Global and project rules in Warp, including `AGENTS.md` and `WARP.md`.
 - [Zed: Agent Instructions](https://zed.dev/docs/ai/instructions) - Which instruction files Zed reads (`.rules`, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, and others) and in what order.
+
+## Real-World Examples
+
+Instruction files committed to public repositories. Each link points to the file on the default branch.
+
+### C and C++
+
+- [ClickHouse](https://github.com/ClickHouse/ClickHouse/blob/master/AGENTS.md) - `AGENTS.md` centered on fetching and reading CI reports and failed tests for a PR.
+- [Electron](https://github.com/electron/electron/blob/main/CLAUDE.md) - `CLAUDE.md` with build tools setup, directory layout, and the patch-based development workflow.
+- [Envoy](https://github.com/envoyproxy/envoy/blob/main/AGENTS.md) - `AGENTS.md` covering Docker-based builds, CI, and Bazel BUILD file conventions.
+- [workerd](https://github.com/cloudflare/workerd/blob/main/AGENTS.md) - `AGENTS.md` for the Cloudflare Workers runtime with build commands, architecture, and listed anti-patterns.
+
+### C# and .NET
+
+- [ASP.NET Core](https://github.com/dotnet/aspnetcore/blob/main/.github/copilot-instructions.md) - Copilot instructions on task scope, public API changes, assembly boundaries, and running tests.
+- [Entity Framework Core](https://github.com/dotnet/efcore/blob/main/.github/copilot-instructions.md) - Copilot instructions for code style, dependency management, and test conventions.
+- [.NET MAUI](https://github.com/dotnet/maui/blob/main/.github/copilot-instructions.md) - Copilot instructions with environment setup, project structure, and code review guidance.
+- [.NET Runtime](https://github.com/dotnet/runtime/blob/main/.github/copilot-instructions.md) - Copilot instructions on pull requests, AI-generated content disclosure, and building and testing.
+- [Roslyn](https://github.com/dotnet/roslyn/blob/main/AGENTS.md) - `AGENTS.md` for the .NET compiler platform with a map of where things live and an orientation protocol.
+
+### Dart and Flutter
+
+- [Flutter Packages](https://github.com/flutter/packages/blob/main/AGENTS.md) - `AGENTS.md` with environment setup, repository tooling, and contribution principles.
+
+### Elixir
+
+- [Elixir](https://github.com/elixir-lang/elixir/blob/main/AGENTS.md) - `AGENTS.md` covering pull requests, building docs, licensing, and the project rules for AI tools.
+
+### Go
+
+- [Argo CD](https://github.com/argoproj/argo-cd/blob/master/AGENTS.md) - `AGENTS.md` with a PR authorization policy, required local checks, and code rules.
+- [Caddy](https://github.com/caddyserver/caddy/blob/master/AGENTS.md) - `AGENTS.md` with code style, architecture notes, and quality gates that match CI.
+- [CockroachDB](https://github.com/cockroachdb/cockroach/blob/master/CLAUDE.md) - `CLAUDE.md` with Bazel-based build and test commands and coding guidelines.
+- [containerd](https://github.com/containerd/containerd/blob/main/AGENTS.md) - `AGENTS.md` on preparing changes, validation, subsystem context, and reporting security findings.
+- [Crush](https://github.com/charmbracelet/crush/blob/main/AGENTS.md) - `AGENTS.md` with architecture, build and test commands, and testing with mock providers.
+- [Gitea](https://github.com/go-gitea/gitea/blob/main/AGENTS.md) - Short bullet-list `AGENTS.md` on verification, commit trailers, comments, and locale files.
+- [GitHub CLI](https://github.com/cli/cli/blob/trunk/AGENTS.md) - `AGENTS.md` listing invariants, files to read before changing code, and local validation steps.
+- [GitHub MCP Server](https://github.com/github/github-mcp-server/blob/main/.github/copilot-instructions.md) - Copilot instructions with build, validation, and test steps.
+- [Hugo](https://github.com/gohugoio/hugo/blob/master/AGENTS.md) - Short `AGENTS.md` on brevity, naming, avoiding global state, and integration-style tests.
+- [k6](https://github.com/grafana/k6/blob/master/AGENTS.md) - `AGENTS.md` with the project overview and common build, test, and lint commands.
+- [Kubernetes](https://github.com/kubernetes/kubernetes/blob/master/AGENTS.md) - `AGENTS.md` with communication preferences, constraints, commands, and style.
+- [lazygit](https://github.com/jesseduffield/lazygit/blob/master/AGENTS.md) - `AGENTS.md` on commit structure, `fixup!` iteration, and surfacing decisions mid-implementation.
+- [Prometheus](https://github.com/prometheus/prometheus/blob/main/AGENTS.md) - `AGENTS.md` covering PR titles, commits, release notes, tests, and performance work.
+- [Temporal](https://github.com/temporalio/temporal/blob/main/AGENTS.md) - `AGENTS.md` with core mandates, project structure, commands, and error handling.
+- [TiDB](https://github.com/pingcap/tidb/blob/master/AGENTS.md) - `AGENTS.md` with non-negotiables, a decision matrix, a pre-flight checklist, and a repository map.
+- [Traefik](https://github.com/traefik/traefik/blob/master/AGENTS.md) - `AGENTS.md` with core vocabulary, where things live, and testing conventions.
+
+### Java, Kotlin, and Scala
+
+- [Apache Flink](https://github.com/apache/flink/blob/master/AGENTS.md) - `AGENTS.md` with architecture boundaries, common change patterns, and testing standards.
+- [Apache Kafka](https://github.com/apache/kafka/blob/trunk/AGENTS.md) - `AGENTS.md` with repository layout and Gradle build commands.
+- [Apache Spark](https://github.com/apache/spark/blob/master/AGENTS.md) - `AGENTS.md` with pre-flight checks, Scala and Python test base classes, and CI failure investigation.
+- [Elasticsearch](https://github.com/elastic/elasticsearch/blob/main/AGENTS.md) - `AGENTS.md` with a toolchain snapshot, build and verification tasks, and a testing cheatsheet.
+- [IntelliJ IDEA Community](https://github.com/JetBrains/intellij-community/blob/master/AGENTS.md) - `AGENTS.md` with project invariants, module-specific rules, and mandatory rules.
+- [Now in Android](https://github.com/android/nowinandroid/blob/main/AGENTS.md) - `AGENTS.md` describing the app architecture, modules, and build and test commands.
+- [Quarkus](https://github.com/quarkusio/quarkus/blob/main/AGENTS.md) - `AGENTS.md` with coding conventions, classloading rules, and build commands.
+
+### JavaScript and TypeScript
+
+- [Angular](https://github.com/angular/angular/blob/main/AGENTS.md) - `AGENTS.md` with environment, key docs, testing, and pull request notes.
+- [Astro](https://github.com/withastro/astro/blob/main/AGENTS.md) - `AGENTS.md` with working principles, a style guide, and monorepo structure.
+- [Bluesky Social App](https://github.com/bluesky-social/social-app/blob/main/AGENTS.md) - `AGENTS.md` for a React Native app with pnpm scripts, testing, and internationalization rules.
+- [Cloudflare Agents](https://github.com/cloudflare/agents/blob/main/AGENTS.md) - `AGENTS.md` that also documents its nested `AGENTS.md` files per package.
+- [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/GEMINI.md) - `GEMINI.md` with project overview, build, testing, and documentation conventions.
+- [Grafana](https://github.com/grafana/grafana/blob/main/AGENTS.md) - `AGENTS.md` with principles, comment rules, human review gates, and backend and frontend commands.
+- [Kibana](https://github.com/elastic/kibana/blob/main/AGENTS.md) - `AGENTS.md` with setup, testing, code style, i18n, and CI notes.
+- [n8n](https://github.com/n8n-io/n8n/blob/master/AGENTS.md) - `AGENTS.md` with architecture overview, commands, technology stack, and development patterns.
+- [Next.js](https://github.com/vercel/next.js/blob/canary/AGENTS.md) - `AGENTS.md` with codebase structure, build commands, and fast local development steps.
+- [OpenCode](https://github.com/anomalyco/opencode/blob/dev/AGENTS.md) - `AGENTS.md` with branch names, commit and PR titles, style guide, and type checking.
+- [Payload](https://github.com/payloadcms/payload/blob/main/CLAUDE.md) - `CLAUDE.md` with project structure, build commands, testing, and i18n.
+- [Playwright](https://github.com/microsoft/playwright/blob/main/CLAUDE.md) - `CLAUDE.md` covering build, lint, tests, the DEPS system, and commit conventions.
+- [pnpm](https://github.com/pnpm/pnpm/blob/main/AGENTS.md) - `AGENTS.md` with project philosophy, version policy, repository structure, and testing.
+- [Prisma ORM](https://github.com/prisma/orm/blob/main/AGENTS.md) - `AGENTS.md` with golden rules, typesafety rules, and pointers to skills and rules.
+- [React Router](https://github.com/remix-run/react-router/blob/main/AGENTS.md) - `AGENTS.md` with commands, modes, architecture, and future flags.
+- [Sentry JavaScript SDK](https://github.com/getsentry/sentry-javascript/blob/develop/AGENTS.md) - `AGENTS.md` with package manager, git workflow, and pre-PR checks.
+- [Storybook](https://github.com/storybookjs/storybook/blob/next/AGENTS.md) - `AGENTS.md` with sandbox notes, PR requirements, and testing expectations.
+- [Supabase](https://github.com/supabase/supabase/blob/master/AGENTS.md) - `AGENTS.md` for the monorepo with structure, common commands, CI, and conventions.
+- [tldraw](https://github.com/tldraw/tldraw/blob/main/AGENTS.md) - `AGENTS.md` with core rules, a validation workflow, and architecture notes.
+- [Twenty](https://github.com/twentyhq/twenty/blob/main/CLAUDE.md) - `CLAUDE.md` with house rules, commands, and gotchas.
+- [TypeScript](https://github.com/microsoft/TypeScript/blob/main/.github/copilot-instructions.md) - Copilot instructions on compiler tests, fixes, and a PR checklist.
+- [Vercel AI SDK](https://github.com/vercel/ai/blob/main/AGENTS.md) - `AGENTS.md` with repository structure, core APIs, import patterns, and coding standards.
+- [Vitest](https://github.com/vitest-dev/vitest/blob/main/AGENTS.md) - `AGENTS.md` with setup, correct and incorrect test filter usage, and project structure.
+- [VS Code](https://github.com/microsoft/vscode/blob/main/.github/copilot-instructions.md) - Copilot instructions on validating TypeScript changes, coding guidelines, and recorded learnings.
+- [WordPress Gutenberg](https://github.com/WordPress/gutenberg/blob/trunk/AGENTS.md) - `AGENTS.md` with dev environment tips, progressive discovery, and code quality rules.
+
+### PHP
+
+- [Appwrite](https://github.com/appwrite/appwrite/blob/main/AGENTS.md) - `AGENTS.md` with stack, layout, libraries, modules, and the HTTP action lifecycle.
+- [Nextcloud Server](https://github.com/nextcloud/server/blob/master/AGENTS.md) - `AGENTS.md` with the contribution policy and repository-specific requirements.
+
+### Python
+
+- [Apache Airflow](https://github.com/apache/airflow/blob/main/AGENTS.md) - `AGENTS.md` with environment setup, architecture boundaries, and the security model.
+- [Gradio](https://github.com/gradio-app/gradio/blob/main/AGENTS.md) - `AGENTS.md` with repository structure, PR rules, and an agentic contribution policy.
+- [Home Assistant](https://github.com/home-assistant/core/blob/dev/AGENTS.md) - `AGENTS.md` shared by Copilot and Claude Code with commit, testing, and AI policy sections.
+- [LangChain](https://github.com/langchain-ai/langchain/blob/master/AGENTS.md) - `AGENTS.md` with monorepo architecture and test and lint commands.
+- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk/blob/main/AGENTS.md) - `AGENTS.md` with branching model, package management, and type checking.
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python/blob/main/AGENTS.md) - Long `AGENTS.md` with mandatory rules, code review rules, and an operation guide.
+- [pandas](https://github.com/pandas-dev/pandas/blob/main/AGENTS.md) - `AGENTS.md` with persona, decision heuristics, and type hint and docstring guidance.
+- [PostHog](https://github.com/PostHog/posthog/blob/master/AGENTS.md) - `AGENTS.md` with codebase structure, commands, security, and architecture guidelines.
+- [Pydantic AI](https://github.com/pydantic/pydantic-ai/blob/main/AGENTS.md) - `AGENTS.md` on gathering context, readiness checks, and contribution requirements.
+- [PyTorch](https://github.com/pytorch/pytorch/blob/main/CLAUDE.md) - `CLAUDE.md` with an AI policy, build, testing, and type stub notes.
+- [Saleor](https://github.com/saleor/saleor/blob/main/CLAUDE.md) - `CLAUDE.md` with deployment model, multi-tenancy rules, and GraphQL conventions.
+- [Sentry](https://github.com/getsentry/sentry/blob/master/AGENTS.md) - `AGENTS.md` with command execution guidance and feature flag notes.
+- [Streamlit](https://github.com/streamlit/streamlit/blob/develop/AGENTS.md) - `AGENTS.md` with tech stack, folder structure, shell policy, and testing strategy.
+- [Transformers](https://github.com/huggingface/transformers/blob/main/AGENTS.md) - `AGENTS.md` on commands, pre-PR checks, and the copy and modular model system.
+- [vLLM](https://github.com/vllm-project/vllm/blob/main/AGENTS.md) - `AGENTS.md` with a contribution policy and a `uv`-based development workflow.
+- [Zulip](https://github.com/zulip/zulip/blob/main/AGENTS.md) - `AGENTS.md` on philosophy, workflow, and commit discipline for AI contributions.
+
+### Ruby
+
+- [Discourse](https://github.com/discourse/discourse/blob/main/AGENTS.md) - `AGENTS.md` with development rules, testing, linting, and site settings.
+- [Ruby on Rails](https://github.com/rails/rails/blob/main/AGENTS.md) - `AGENTS.md` with architecture overview, testing commands, and code conventions.
+
+### Rust
+
+- [Biome](https://github.com/biomejs/biome/blob/main/AGENTS.md) - `AGENTS.md` with an implementation gate, final review, and rules for user-facing changes.
+- [Bun](https://github.com/oven-sh/bun/blob/main/CLAUDE.md) - `CLAUDE.md` on building, testing, code architecture, and what reviewers catch.
+- [Codex](https://github.com/openai/codex/blob/main/AGENTS.md) - `AGENTS.md` for the Codex CLI with crate conventions, code review rules, and TUI style rules.
+- [Deno](https://github.com/denoland/deno/blob/main/CLAUDE.md) - `CLAUDE.md` with git workflow, high-level overview, and quick start.
+- [GitButler](https://github.com/gitbutlerapp/gitbutler/blob/master/AGENTS.md) - `AGENTS.md` with a repo map, working style, and scoped instructions.
+- [goose](https://github.com/aaif-goose/goose/blob/main/AGENTS.md) - `AGENTS.md` with contribution workflow, setup, commands, and structure.
+- [Nushell](https://github.com/nushell/nushell/blob/main/AGENTS.md) - `AGENTS.md` with testing, code style, and issue and PR guidelines.
+- [Ruff](https://github.com/astral-sh/ruff/blob/main/AGENTS.md) - `AGENTS.md` with code review rules, writing guidance, and test commands.
+- [rust-analyzer](https://github.com/rust-lang/rust-analyzer/blob/master/AGENTS.md) - `AGENTS.md` with AI policy, change workflow, key invariants, and generated code rules.
+- [uv](https://github.com/astral-sh/uv/blob/main/AGENTS.md) - Rule list using ALWAYS, PREFER, and AVOID for tests, error handling, and builds.
+- [Warp](https://github.com/warpdotdev/warp/blob/master/AGENTS.md) - `AGENTS.md` with development commands and architecture overview.
+- [Zed](https://github.com/zed-industries/zed/blob/main/.rules) - `.rules` file with Rust coding guidelines and GPUI concepts.
+
+### Zig
+
+- [Ghostty](https://github.com/ghostty-org/ghostty/blob/main/AGENTS.md) - `AGENTS.md` with commands, directory structure, and issue and PR guidelines.
+
+### Rules Directories
+
+- [Cline](https://github.com/cline/cline/tree/main/.clinerules) - `.clinerules/` directory split by topic, such as network, storage, and protobuf development.
+- [Temporal](https://github.com/temporalio/temporal/tree/main/.cursor/rules) - `.cursor/rules/` with a review rule in `.mdc` format.
+- [tRPC](https://github.com/trpc/trpc/tree/main/.cursor/rules) - `.cursor/rules/` with separate `.mdc` files for coding guidelines, pnpm, and test patterns.
+
+### Contribution Policies for Agents
+
+- [CPython](https://github.com/python/cpython/blob/main/AGENTS.md) - `AGENTS.md` that points agents to the CPython AI tools policy before any change.
+- [Node.js](https://github.com/nodejs/node/blob/main/AGENTS.md) - `AGENTS.md` listing allowed contributions, prohibited activities, and violations.
+- [Nuxt](https://github.com/nuxt/nuxt/blob/main/AGENTS.md) - `AGENTS.md` that forbids AI-authored issues, comments, and PR descriptions and requires disclosure.
+- [OpenTofu](https://github.com/opentofu/opentofu/blob/main/AGENTS.md) - `AGENTS.md` stating that the project does not accept LLM-generated contributions.
+- [Windows Terminal](https://github.com/microsoft/terminal/blob/main/AGENTS.md) - `AGENTS.md` with an AI usage policy and instructions for agents.
 
 ## Contributing
 
