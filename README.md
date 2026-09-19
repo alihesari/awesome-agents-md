@@ -10,6 +10,7 @@ Examples link to files in real projects, grouped by stack.
 - [Real-World Examples](#real-world-examples)
 - [Templates and Generators](#templates-and-generators)
 - [Tools](#tools)
+- [Guides and Articles](#guides-and-articles)
 <!-- toc-end -->
 
 ## Specs and Official Docs
@@ -238,6 +239,32 @@ Instruction files committed to public repositories. Each link points to the file
 
 - [agnix](https://github.com/agent-sh/agnix) - Linter and language server that validates `CLAUDE.md`, `AGENTS.md`, `SKILL.md`, hooks, and MCP config, with autofixes.
 - [cclint](https://github.com/carlrannaberg/cclint) - Linter for Claude Code project files, including `CLAUDE.md` and `AGENTS.md`.
+
+## Guides and Articles
+
+### Official
+
+- [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices) - Anthropic guidance on writing and tuning `CLAUDE.md` alongside other Claude Code workflows.
+- [Copilot coding agent now supports AGENTS.md](https://github.blog/changelog/2025-08-28-copilot-coding-agent-now-supports-agents-md-custom-instructions/) - GitHub changelog entry on `AGENTS.md` support in the Copilot coding agent.
+- [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) - Anthropic engineering post on what to put in an agent's context and why.
+- [Globs in AGENTS.md](https://ampcode.com/news/globs-in-AGENTS.md) - Amp post on including other files from `AGENTS.md` only when matching files are read.
+- [How to write a great agents.md](https://github.blog/ai-and-ml/github-copilot/how-to-write-a-great-agents-md-lessons-from-over-2500-repositories/) - GitHub analysis of over 2,500 repositories and the patterns that worked.
+- [Using CLAUDE.md files](https://claude.com/blog/using-claude-md-files) - Anthropic post on structuring `CLAUDE.md` for a codebase.
+- [Using custom instructions for Copilot code review](https://docs.github.com/en/copilot/tutorials/use-custom-instructions) - GitHub tutorial on writing instructions that shape Copilot code review.
+
+### Community
+
+- [A Complete Guide to AGENTS.md](https://www.aihero.dev/a-complete-guide-to-agents-md) - Guide on keeping `AGENTS.md` focused and using progressive disclosure.
+- [Context Engineering for Coding Agents](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html) - Overview on martinfowler.com of the context options coding agents offer, including rules files.
+- [Improve your AI code output with AGENTS.md](https://www.builder.io/blog/agents-md) - Builder.io article with tips on dos and don'ts, file-scoped commands, and examples.
+- [Writing a good CLAUDE.md](https://www.humanlayer.dev/blog/writing-a-good-claude-md) - HumanLayer post on keeping `CLAUDE.md` short, universal, and pointer-based.
+
+### Research
+
+- [Agent READMEs: An Empirical Study of Context Files for Agentic Coding](https://arxiv.org/abs/2511.12884) - Study of 2,303 agent context files from 1,925 repositories covering structure, maintenance, and content.
+- [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?](https://arxiv.org/abs/2602.11988) - Benchmark study measuring whether context files improve agent task success.
+- [On the Impact of AGENTS.md Files on the Efficiency of AI Coding Agents](https://arxiv.org/abs/2601.20404) - Study of how `AGENTS.md` files affect agent runtime and token use.
+- [On the Use of Agentic Coding Manifests: An Empirical Study of Claude Code](https://arxiv.org/abs/2509.14744) - Analysis of 253 `CLAUDE.md` files from 242 repositories and their common structure and content.
 
 ## Contributing
 
