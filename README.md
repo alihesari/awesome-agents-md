@@ -8,6 +8,7 @@ Examples link to files in real projects, grouped by stack.
 
 - [Specs and Official Docs](#specs-and-official-docs)
 - [Real-World Examples](#real-world-examples)
+- [Templates and Generators](#templates-and-generators)
 <!-- toc-end -->
 
 ## Specs and Official Docs
@@ -195,6 +196,29 @@ Instruction files committed to public repositories. Each link points to the file
 - [Nuxt](https://github.com/nuxt/nuxt/blob/main/AGENTS.md) - `AGENTS.md` that forbids AI-authored issues, comments, and PR descriptions and requires disclosure.
 - [OpenTofu](https://github.com/opentofu/opentofu/blob/main/AGENTS.md) - `AGENTS.md` stating that the project does not accept LLM-generated contributions.
 - [Windows Terminal](https://github.com/microsoft/terminal/blob/main/AGENTS.md) - `AGENTS.md` with an AI usage policy and instructions for agents.
+
+## Templates and Generators
+
+### Collections
+
+- [agent-style](https://github.com/yzhao062/agent-style) - Set of 21 writing rules packaged for Claude Code, Codex, Copilot, Cursor, and Aider.
+- [ai-prompts](https://github.com/instructa/ai-prompts) - Prompts and rule files for Cursor, Cline, Windsurf, and GitHub Copilot.
+- [Aider conventions](https://github.com/Aider-AI/conventions) - Community convention files for use with Aider.
+- [awesome-claude-md](https://github.com/josix/awesome-claude-md) - Collection of `CLAUDE.md` files from public projects with analyses and templates.
+- [awesome-copilot](https://github.com/github/awesome-copilot) - Community instructions, agents, and skills for GitHub Copilot, including a folder of `.instructions.md` files.
+- [awesome-cursor-rules-mdc](https://github.com/sanjeed5/awesome-cursor-rules-mdc) - Cursor rules in the `.mdc` format, organized by library and framework.
+- [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) - Large collection of `.cursorrules` files grouped by framework and language.
+- [awesome-windsurfrules](https://github.com/SchneiderSam/awesome-windsurfrules) - Collection of `global_rules.md` and `.windsurfrules` files.
+- [devin.cursorrules](https://github.com/grapeot/devin.cursorrules) - Rules and helper scripts that add planning and self-evolving notes to Cursor and Windsurf.
+- [GitHub Docs: Custom instructions examples](https://docs.github.com/en/copilot/tutorials/customization-library/custom-instructions) - Example Copilot instruction files for common languages and tasks.
+- [junie-guidelines](https://github.com/JetBrains/junie-guidelines) - Guideline files for JetBrains Junie, organized by technology.
+- [my-claude-code-setup](https://github.com/centminmod/my-claude-code-setup) - Starter `CLAUDE.md` templates plus a memory bank layout for Claude Code.
+
+### Generators
+
+- [agentrc](https://github.com/microsoft/agentrc) - Analyzes a codebase and generates agent instruction files from the code.
+- [agentseed](https://github.com/avinshe/agentseed) - CLI that writes an `AGENTS.md` from detected languages, frameworks, and commands without an API key.
+- [GenerateAgents.md](https://github.com/originalankur/GenerateAgents.md) - Generates `AGENTS.md` files for local or GitHub repositories using DSPy.
 
 ## Contributing
 
