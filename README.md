@@ -255,6 +255,7 @@ Instruction files committed to public repositories. Each link points to the file
 ### Community
 
 - [A Complete Guide to AGENTS.md](https://www.aihero.dev/a-complete-guide-to-agents-md) - Guide on keeping `AGENTS.md` focused and using progressive disclosure.
+- [AGENTS.md vs CLAUDE.md](https://rigfit-harness.vercel.app/agents-md-vs-claude-md/) - Which instruction file Claude Code, Codex, OpenCode, goose, Aider and Gemini CLI read, in what order, and how to keep one source of truth, with links to each tool's docs.
 - [Context Engineering for Coding Agents](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html) - Overview on martinfowler.com of the context options coding agents offer, including rules files.
 - [Improve your AI code output with AGENTS.md](https://www.builder.io/blog/agents-md) - Builder.io article with tips on dos and don'ts, file-scoped commands, and examples.
 - [Writing a good CLAUDE.md](https://www.humanlayer.dev/blog/writing-a-good-claude-md) - HumanLayer post on keeping `CLAUDE.md` short, universal, and pointer-based.
