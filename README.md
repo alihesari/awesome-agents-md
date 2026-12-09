@@ -239,6 +239,7 @@ Instruction files committed to public repositories. Each link points to the file
 
 - [agnix](https://github.com/agent-sh/agnix) - Linter and language server that validates `CLAUDE.md`, `AGENTS.md`, `SKILL.md`, hooks, and MCP config, with autofixes.
 - [cclint](https://github.com/carlrannaberg/cclint) - Linter for Claude Code project files, including `CLAUDE.md` and `AGENTS.md`.
+- [driftcheck](https://github.com/kumar-miskin/driftcheck) - Checks `AGENTS.md` and `CLAUDE.md` against the repo for dead paths, unknown commands, and oversize files; runs as a GitHub Action.
 
 ## Guides and Articles
 
