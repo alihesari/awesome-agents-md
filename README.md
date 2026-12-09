@@ -239,6 +239,7 @@ Instruction files committed to public repositories. Each link points to the file
 
 - [agnix](https://github.com/agent-sh/agnix) - Linter and language server that validates `CLAUDE.md`, `AGENTS.md`, `SKILL.md`, hooks, and MCP config, with autofixes.
 - [cclint](https://github.com/carlrannaberg/cclint) - Linter for Claude Code project files, including `CLAUDE.md` and `AGENTS.md`.
+- [LintLang](https://github.com/hermes-labs-ai/lintlang) - Deterministic static analysis for agent instructions, tool descriptions, and schemas, with an opt-in CI check.
 
 ## Guides and Articles
 
