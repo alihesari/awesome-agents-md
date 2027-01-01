@@ -194,6 +194,7 @@ Instruction files committed to public repositories. Each link points to the file
 ### Contribution Policies for Agents
 
 - [CPython](https://github.com/python/cpython/blob/main/AGENTS.md) - `AGENTS.md` that points agents to the CPython AI tools policy before any change.
+- [GUARDS.md](https://github.com/framerslab/guards.md/blob/master/AGENTS.md) - Links agent instructions to a separate file access policy and tells agents to stop when a check refuses an operation.
 - [Node.js](https://github.com/nodejs/node/blob/main/AGENTS.md) - `AGENTS.md` listing allowed contributions, prohibited activities, and violations.
 - [Nuxt](https://github.com/nuxt/nuxt/blob/main/AGENTS.md) - `AGENTS.md` that forbids AI-authored issues, comments, and PR descriptions and requires disclosure.
 - [OpenTofu](https://github.com/opentofu/opentofu/blob/main/AGENTS.md) - `AGENTS.md` stating that the project does not accept LLM-generated contributions.
